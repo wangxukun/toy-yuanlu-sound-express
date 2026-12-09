@@ -1,1 +1,91 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 远路播客品牌主题 Token — 可直接从 wxkzd.com 前端复制主色值一键继承 */
+:root {
+  --yl-brand-primary: #144A3E;
+  --yl-brand-primary-hover: #0F3B31;
+  --yl-brand-accent: #C47617;
+  --yl-brand-surface: #FCFBF8;
+  --yl-canvas: #F5F2EB;
+  --yl-border: #DDD8CC;
+  --yl-border-strong: #C2BAA8;
+  --yl-ink: #171D1C;
+  --yl-ink-muted: #55615E;
+  --yl-danger: #B83B32;
+  --yl-accent-amber: #C47617;
+  --yl-accent-teal: #0D7A84;
+  --yl-accent-glow: rgba(20, 74, 62, 0.14);
+}
+
+.dark {
+  --yl-brand-primary: #37A68C;
+  --yl-brand-primary-hover: #2C8B75;
+  --yl-brand-accent: #E8A441;
+  --yl-brand-surface: #151F23;
+  --yl-canvas: #0D1417;
+  --yl-border: #25343A;
+  --yl-border-strong: #374D56;
+  --yl-ink: #EEF2F0;
+  --yl-ink-muted: #93A5AA;
+  --yl-danger: #E66E63;
+  --yl-accent-amber: #E8A441;
+  --yl-accent-teal: #3CC5CF;
+  --yl-accent-glow: rgba(55, 166, 140, 0.2);
+}
+
+.theme-sakura {
+  --yl-brand-primary: #A63B63;
+  --yl-brand-primary-hover: #8C2E52;
+  --yl-brand-accent: #C67328;
+  --yl-brand-surface: #FFFBF9;
+  --yl-canvas: #F9F2F4;
+  --yl-border: #E8D5DC;
+  --yl-border-strong: #D4B4C0;
+  --yl-ink: #24171C;
+  --yl-ink-muted: #6E5861;
+  --yl-danger: #C63646;
+  --yl-accent-amber: #C67328;
+  --yl-accent-teal: #167D87;
+  --yl-accent-glow: rgba(166, 59, 99, 0.14);
+}
+
+@layer base {
+  body {
+    background-color: var(--yl-canvas);
+    color: var(--yl-ink);
+    font-family: var(--font-sans), var(--font-cjk), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display), var(--font-cjk), Georgia, serif;
+  }
+
+  .font-tabular {
+    font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.split-flap-cell {
+  position: relative;
+}
+.split-flap-cell::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

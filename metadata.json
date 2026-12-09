@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
-  "requestFramePermissions": [],
+  "name": "远路·声音列车",
+  "description": "基于 B站 Toy 平台与远路播客资源的自然语流精听实训与双轨语调跟读工作台——开启您的专属声音旅程。",
+  "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
